@@ -1,0 +1,8 @@
+[project]
+name = "mermaid-tpc-test"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "cyberark-tpc-plugin-validator>=0.7.0",
+]

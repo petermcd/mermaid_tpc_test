@@ -1,0 +1,35 @@
+version = 1
+revision = 3
+requires-python = ">=3.11"
+
+[[package]]
+name = "cyberark-tpc-plugin-parser"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/04/f2cb083c5e0e45e7da9c1a19953a101d369588b4118b3dd6da9ed4be4fec/cyberark_tpc_plugin_parser-0.2.0.tar.gz", hash = "sha256:31a6081e3d5c8a3d5809a625620ab9239704ce936beb4204082be10ddfcb9382", size = 7900, upload-time = "2025-10-05T13:18:17.977Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c9/4f/2ca7f74ef6fd1b79f9bd35e0c0ec97a477d5f39a32a14335e8499bedd653/cyberark_tpc_plugin_parser-0.2.0-py3-none-any.whl", hash = "sha256:7b1c4beeea77d54b2ded963addd005d4c51b7acb12d1e6e604bd57d114b3ede4", size = 11972, upload-time = "2025-10-05T13:18:16.866Z" },
+]
+
+[[package]]
+name = "cyberark-tpc-plugin-validator"
+version = "0.7.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "cyberark-tpc-plugin-parser" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/aa/5b/26b6f5d9e98f487ebe236c5f0346ffebc88b3f77abe55f2196bc8e2758e7/cyberark_tpc_plugin_validator-0.7.0.tar.gz", hash = "sha256:8e8764f4e12d8cac525c76b471490489eba14241c3278e72a06529b29d3f89f3", size = 15263, upload-time = "2025-10-05T14:48:31.351Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2a/3a/e099e3b9dd1bdc65e2280195f38f6c309e839fa2a8efa4257d0ef4f5ec17/cyberark_tpc_plugin_validator-0.7.0-py3-none-any.whl", hash = "sha256:4ec80aae8889db4bf1185711b323e2561b3422606a3ef186c9e1fb310071949e", size = 23585, upload-time = "2025-10-05T14:48:30.33Z" },
+]
+
+[[package]]
+name = "mermaid-tpc-test"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "cyberark-tpc-plugin-validator" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cyberark-tpc-plugin-validator", specifier = ">=0.7.0" }]
